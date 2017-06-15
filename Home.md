@@ -62,6 +62,13 @@ pause와 관련된 함수가 사용되도록 하였습니다.
 ![](https://github.com/kimjw13/qwer/blob/master/final%20project/screenshot/o9.png)
 
 
+--tetris 게임 구조도
+
+![](https://github.com/kimjw13/qwer/blob/master/final%20project/screenshot/o10.png)
+
+
+
+
 
 
 
