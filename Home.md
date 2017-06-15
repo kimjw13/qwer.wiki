@@ -4,6 +4,9 @@
 프로젝트 소개
 : 기본적인 테트리스 게임을 만들었습니다.
 
+original code link
+https://inventwithpython.com/tetromino.py
+
 게임 실행
 : 테트리스 게임에서 사용되는 테트리스 블럭의 종류는 아래의 사진에서 보이듯이 총 7개의 종류입니다.
 
@@ -44,8 +47,15 @@ pause와 관련된 함수가 사용되도록 하였습니다.
 ![](https://github.com/kimjw13/qwer/blob/master/final%20project/screenshot/o1.png)
 ![](https://github.com/kimjw13/qwer/blob/master/final%20project/screenshot/o2.png)
 ![](https://github.com/kimjw13/qwer/blob/master/final%20project/screenshot/o3.png)
-![](https://github.com/kimjw13/qwer/blob/master/final%20project/screenshot/o4.png)
 ![](https://github.com/kimjw13/qwer/blob/master/final%20project/screenshot/o5.png)
+
+--tetris 게임 실행화면에서의 구조
+![](https://github.com/kimjw13/qwer/blob/master/final%20project/screenshot/o4.png)
+
+--tetris 처음
+
+
+
 
 
 
