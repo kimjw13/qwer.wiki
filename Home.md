@@ -52,7 +52,17 @@ pause와 관련된 함수가 사용되도록 하였습니다.
 --tetris 게임 실행화면에서의 구조
 ![](https://github.com/kimjw13/qwer/blob/master/final%20project/screenshot/o4.png)
 
---tetris 처음
+--tetris 처음화면창
+![](https://github.com/kimjw13/qwer/blob/master/final%20project/screenshot/o6.png)
+
+
+--teris 게임화면 기본 골격
+![](https://github.com/kimjw13/qwer/blob/master/final%20project/screenshot/o7.png)
+![](https://github.com/kimjw13/qwer/blob/master/final%20project/screenshot/o8.png)
+![](https://github.com/kimjw13/qwer/blob/master/final%20project/screenshot/o9.png)
+
+
+
 
 
 
