@@ -42,8 +42,10 @@ pause와 관련된 함수가 사용되도록 하였습니다.
 
 --tetris block design
 ![](https://github.com/kimjw13/qwer/blob/master/final%20project/screenshot/o1.png)
-![](https://github.com/kimjw13/qwer/blob/master/final%20project/screenshot/o1.png)
-![](https://github.com/kimjw13/qwer/blob/master/final%20project/screenshot/o1.png)
+![](https://github.com/kimjw13/qwer/blob/master/final%20project/screenshot/o2.png)
+![](https://github.com/kimjw13/qwer/blob/master/final%20project/screenshot/o3.png)
+![](https://github.com/kimjw13/qwer/blob/master/final%20project/screenshot/o4.png)
+![](https://github.com/kimjw13/qwer/blob/master/final%20project/screenshot/o5.png)
 
 
 
