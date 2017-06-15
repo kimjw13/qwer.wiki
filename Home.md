@@ -40,6 +40,11 @@ rungame함수가 실행됩니다. 게임이 실행되면서 사용되는 테트�
 따로 함수를 만들어 rungame 안에서 인용해서 사용합니다. pause와 같은 기능은 if문에서 keyboard_p가 입력되었을때
 pause와 관련된 함수가 사용되도록 하였습니다.
 
+--tetris block design
+![](https://github.com/kimjw13/qwer/blob/master/final%20project/screenshot/o1.png)
+![](https://github.com/kimjw13/qwer/blob/master/final%20project/screenshot/o1.png)
+![](https://github.com/kimjw13/qwer/blob/master/final%20project/screenshot/o1.png)
+
 
 
 
